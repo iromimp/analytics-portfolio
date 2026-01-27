@@ -12,7 +12,7 @@ Sales Manager who controls the promotion/discounting strategy.
 - **Supporting:** Repeat Purchase Rate (customers with ≥2 orders in the month)
 ### 4) Unit of analysis (grain)
 - **Raw grain:** order line (or order, depending on the dataset structure)
-- **Reporting grain:** monthly aggregates by **region**, **customer segment**, and **category** *(store only if available)*
+- **Reporting grain:** monthly aggregates by **region**, **customer segment**, and **category** 
 
 ### 5) Levers
 Discount level by category/region to increase sales while protecting margin.

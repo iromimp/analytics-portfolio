@@ -3,25 +3,18 @@
 ### Metrics (definitions)
 For the **bottom 10 categories by sales** (based on the selected reporting month):
 
-- **MoM Sales % Change**  
-  \[
-  \text{MoM \%} = \frac{\text{Sales}_{\text{this month}} - \text{Sales}_{\text{previous month}}}{\text{Sales}_{\text{previous month}}}
-  \]  
-  **Edge case:** if `Sales_previous_month = 0`, MoM % Change is reported as **N/A (blank)** to avoid misleading “infinite” growth.
+- **MoM Sales % Change**
+  MoM % = (Sales_this_month − Sales_previous_month) / Sales_previous_month  
+  Edge case: if Sales_previous_month = 0, report MoM % as N/A (blank).
 
-- **Profit Margin %**  
-  \[
-  \text{Profit Margin \%} = \frac{\text{Profit}}{\text{Sales}}
-  \]
+- **Profit Margin %**
+  Profit Margin % = Profit / Sales
 
-- **Repeat Purchase Rate (monthly)** *(if customer and order history exists)*  
-  \[
-  \text{Repeat Purchase Rate} =
-  \frac{\#\text{Customers with } \ge 2 \text{ distinct orders in the month}}{\#\text{Total customers in the month}}
-  \]
+- **Repeat Purchase Rate (monthly)** *(if customer and order history exists)*
+  Repeat Purchase Rate = (# customers with ≥ 2 distinct orders in the month) / (# total customers in the month)
 
-- **Average Discount (monthly)**  
-  Average of the `Discount` field for the selected month and segment(s), used as the proxy for promotion intensity.
+- **Average Discount (monthly)**
+  % Orders Discounted = Discounted Orders / Total Orders (discount is binary 0/1)
 
 ---
 
@@ -64,7 +57,7 @@ This page structure supports the decision: **where to promote, how much discount
 ---
 
 ### Hypotheses (3–5)
-- Higher average discount in a category is associated with lower profit margin (trade-off risk).
+- Higher discount frequency (% orders discounted) is associated with lower profit margin (trade-off risk).
 - Bottom categories’ low sales performance is concentrated in specific regions rather than being uniform across all regions.
 - Bottom categories have a lower repeat purchase rate than other categories (demand issue vs price issue).
 - Some bottom categories exhibit high sales volatility (seasonality), which can make them appear “unpopular.”
