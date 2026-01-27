@@ -9,8 +9,7 @@ Sales Manager who controls the promotion/discounting strategy.
 ### 3) Success metrics
 - **Primary:** MoM Sales % Change (bottom 10 categories)
 - **Supporting:** Profit Margin % (bottom 10 categories)
-- **Supporting:** Repeat Purchase Rate (customers with ≥2 orders in the month), **if sufficient history exists**
-
+- **Supporting:** Repeat Purchase Rate (customers with ≥2 orders in the month)
 ### 4) Unit of analysis (grain)
 - **Raw grain:** order line (or order, depending on the dataset structure)
 - **Reporting grain:** monthly aggregates by **region**, **customer segment**, and **category** *(store only if available)*
